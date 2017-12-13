@@ -4,6 +4,12 @@ A short guide to writing better documentation
 
 Please follow a few short rules to get the most out of our documentation.
 
+## The brand dot
+As part of our brand, we add a single dot (period) to the end of all text. However, there are exceptions:
+
+* If the word ends in other punctuation, such as a question mark.
+* If the word is generated as part of navigation, and would therefore break a URL string
+
 ## Headings
 * Don't use `<h1>` headings as they are reserved for page titles
 * Use `<h2>` and `<h3>` for major sections (use your judgement on weighting)
@@ -16,3 +22,9 @@ Example:
 <h2>Heading</h2>
 <h3>Heading</h3>
 ```
+
+## Paragraphs
+Favour longer, conjoined paragraphs over lots of short paragraphs. You don't need to break at every period. Use judgement when decided to break into a new paragraph.
+
+## Lists
+Try to avoid nesting lists deeper than one level (e.g a list inside a list). This can be confusing and hard to read. Instead, make use of headings and lists together to help break text into easy to digest chunks.
