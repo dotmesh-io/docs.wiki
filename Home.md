@@ -43,3 +43,9 @@ Bad example:
 * * Sub item
 * * * Sub sub item
 ```
+### Restricted elements
+Please don't use:
+* Tables
+* Horizontal rules `<hr>`
+* Breaking spaces `<br>`
+* Inline HTML
