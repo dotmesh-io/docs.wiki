@@ -24,7 +24,17 @@ Example:
 ```
 
 ### Paragraphs
-Favour longer, conjoined paragraphs over lots of short paragraphs. You don't need to break at every period. Use judgement when decided to break into a new paragraph.
+Favour longer, conjoined paragraphs over lots of short paragraphs. You don't need to break at every period. Use judgement when deciding to break into a new paragraph.
 
 ### Lists
-Try to avoid nesting lists deeper than one level (e.g a list inside a list). This can be confusing and hard to read. Instead, make use of headings and lists together to help break text into easy to digest chunks.
+Try to avoid nesting lists deeper than one level (e.g a list inside a list inside a list). This can be confusing and hard to read. Instead, make use of headings and lists together to help break text into easy to digest chunks.
+
+* Item
+** Sub item
+
+Good example:
+
+```bash
+* Item
+** Sub item
+```
