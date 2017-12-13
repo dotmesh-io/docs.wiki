@@ -21,8 +21,6 @@ Example:
 ```bash
 ## Heading
 ### Heading
-<h2>Heading</h2>
-<h3>Heading</h3>
 ```
 
 ### Paragraphs
