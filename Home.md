@@ -14,6 +14,7 @@ As part of our brand, we add a single dot (period) to the end of all text. Howev
 * Don't use `<h1>` headings as they are reserved for page titles
 * Use `<h2>` and `<h3>` for major sections (use your judgement on weighting)
 * Use `<h4>`, `<h5>` and `<h6>` for minor headings
+* No `<code>` in headings
 * Never stack headings (having a heading directly after a heading in the markup). 
 
 Example:
