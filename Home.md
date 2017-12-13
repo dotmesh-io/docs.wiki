@@ -27,6 +27,9 @@ Example:
 Favour longer, conjoined paragraphs over lots of short paragraphs. You don't need to break at every period. Use judgement when deciding to break into a new paragraph.
 
 ### Lists
+* Use ordered lists for content that has a sequential ordering to it (e.g steps in a walk-through)
+* Use unordered lists in all other instances.
+
 Try to avoid nesting lists deeper than one level (e.g a list inside a list inside a list). This can be confusing and hard to read. Instead, make use of headings and lists together to help break text into easy to digest chunks.
 
 Good example:
@@ -43,6 +46,7 @@ Bad example:
 * * Sub item
 * * * Sub sub item
 ```
+
 ### Restricted elements
 Please don't use:
 * Tables
