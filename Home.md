@@ -36,5 +36,13 @@ Good example:
 
 ```bash
 * Item
-** Sub item
+* * Sub item
+```
+
+Bad example:
+
+```bash
+* Item
+* * Sub item
+* * * Sub sub item
 ```
