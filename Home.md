@@ -19,6 +19,8 @@ As part of our brand, we add a single dot (period) to the end of all text. Howev
 Example:
 
 ```bash
+## Heading
+### Heading
 <h2>Heading</h2>
 <h3>Heading</h3>
 ```
