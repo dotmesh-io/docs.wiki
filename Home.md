@@ -1,6 +1,8 @@
-Welcome to the docs wiki!
+A short guide to writing better documentation
 
 # Formatting. Best practice
+
+Please follow a few short rules to get the most out of our documentation.
 
 ## Headings
 * Don't use `<h1>` headings (in Markdown, connoted by a single #), as they are reserved for page titles
