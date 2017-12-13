@@ -2,7 +2,7 @@ A short guide to writing better documentation, in a consistent manner. The Wiki 
 
 ## Formatting. Best practice
 
-Please follow these few short rules to get the most out of our documentation. By setting some short rules around markup, we aim to keep things looking and reading in a similar manner.
+By setting some short rules around markup, we aim to keep things looking and reading in a similar manner. Please follow them, there aren't many.
 
 ### The brand dot
 As part of our brand, we add a single dot (period) to the end of all text. However, there are exceptions:
