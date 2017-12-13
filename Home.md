@@ -7,6 +7,7 @@ Welcome to the docs wiki!
 * Use `<h2>` and `<h3>` for major sections (use your judgement on weighting)
 * Use `<h4>`, `<h5>` and `<h6>` for minor headings
 * Never stack headings (having a heading directly after a heading in the markup). 
+
 Example:
 
 ```bash
