@@ -13,7 +13,7 @@ As part of our brand, we add a single dot (period) to the end of all text. Howev
 * No `<code>` in headings
 * Never stack headings (having a heading directly after a heading in the markup). 
 
-Bad Example:
+Bad example:
 
 ```bash
 ## Heading
