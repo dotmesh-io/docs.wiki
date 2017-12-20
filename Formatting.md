@@ -35,7 +35,6 @@ Example.
 ```
 
 ## Shortcodes
-
 Shortcodes are used to inject rich media into markdown. See below for use cases and examples.
 
 ### Videos
@@ -49,4 +48,13 @@ Example (where xxx is the video ID)
 
 ```bash
 {{< vimeo xxx >}}
+```
+
+### Figures
+A figure is used when you wish to add a caption with an image. The shortcode takes two variables, the image URL and the caption itself. 
+
+Example
+
+```bash
+{{< figure src="http://www.fillmurray.com/1600/1200" title="Look it's Bill Murray everybody" >}}
 ```
