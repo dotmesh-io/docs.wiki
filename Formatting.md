@@ -24,11 +24,7 @@ You can also create new pages in a text editor by copy and pasting front matter 
 The title of the page. Be brief and to the point, as this is used in menus
 
 ### synopsis
-Introduce content and provide a quick snapshot of what the page is about.
-
-* Plain text only please (no links, bold, italic etc...). 
-* Stand alone. Don't explicitly reference content in the page itself (as the synopsis is used as an excerpt elsewhere in the docs).
-* No more than 120 characters.
+Introduce content and provide a quick snapshot of what the page is about. **No more than 120 characters.**
 
 ### knowledgelevel 
 By defining complexity of content, you provide a check method for different user groups to engage with the content. Choose from
