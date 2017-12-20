@@ -16,6 +16,7 @@ hugo new concepts/snapshots.md
 ```
 
 ## Page creation (text editor)
+You can also create new pages in a text editor by copy and pasting front matter from another pre-existing page, and changing the front-matter. This isn't ideal, but will work just fine.
 
 ## Front-matter
 
