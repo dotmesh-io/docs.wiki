@@ -1,6 +1,19 @@
 Every docs page follows the same pattern. Although fairly straight forward, a little care should be taken to ensure consistency across pages.
 
 ## Page creation (CLI)
+Hugo allows for page creation, using pre-set archetypes to provide a base for templates. This is the preferred method.
+
+To create, use the following pattern:
+
+```bash
+hugo new <folderdestination>/<pagename>.md
+```
+
+Example
+
+```bash
+hugo new concepts/snapshots.md
+```
 
 ## Page creation (text editor)
 
