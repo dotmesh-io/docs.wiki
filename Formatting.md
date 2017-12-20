@@ -2,11 +2,32 @@ Every docs page follows the same pattern. Although fairly straight forward, a li
 
 ## Front-matter
 
-### Add a synopsis to every docs page
-Excerpts are used to introduce content and provide a quick snapshot of what the page is about.
+### title
+The title of the page. Be brief and to the point, as this is used in menus
+
+### synopsis
+Introduce content and provide a quick snapshot of what the page is about.
 
 * Plain text only please (no links, bold, italic etc...). 
 * Stand alone. Don't explicitly reference content in the page itself (as the synopsis is used as an excerpt elsewhere in the docs).
-* ~ 100 characters but no more than 120.
+* No more than 120 characters.
+
+### knowledgelevel 
+By defining complexity of content, you provide a check method for different user groups to engage with the content. Choose from
+* Beginner
+* Intermediate 
+* Advanced
+* Expert
+
+### parent
+If this is a child page, you must define it's parent. The parent is the folder the item belongs to. 
+
+Example.
+
+```bash 
+[menu]
+  [menu.main]
+    parent = "concepts"
+```
 
 ## Shortcodes
