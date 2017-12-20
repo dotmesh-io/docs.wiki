@@ -7,6 +7,7 @@ As part of our brand, we add a single dot (period) to the end of all text. Howev
 * If the word is generated as part of navigation, and would therefore break a URL string
 
 ### Headings
+* Keep headings short and snappy. Headings define and break-up content. Long headings are hard to digest.
 * Don't use `<h1>` headings as they are reserved for page titles
 * Use `<h2>` and `<h3>` for major sections (use your judgement on weighting)
 * Use `<h4>`, `<h5>` and `<h6>` for minor headings
