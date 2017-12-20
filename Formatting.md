@@ -60,20 +60,4 @@ Example
 ```
 
 ### Code
-You can add codeblocks using git code fence syntax. Be sure to define the language type.
-
-Example
-
-```bash
-```go
-package main
-
-import (
-	"fmt"
-	"os"
-	"github.com/lukemarsden/datamesh/cmd/dm/pkg/commands"
-	"github.com/opentracing/opentracing-go"
-	zipkin "github.com/openzipkin/zipkin-go-opentracing"
-)
-```
-```
+You can add codeblocks using git code fence syntax. Be sure to define the language type. [Hugo codefences](https://gohugo.io/content-management/syntax-highlighting/#highlight-in-code-fences)
