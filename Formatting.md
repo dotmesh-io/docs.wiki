@@ -60,4 +60,6 @@ Example
 ```
 
 ### Code
-You can add codeblocks using git code fence syntax. Be sure to define the language type. [Hugo codefences](https://gohugo.io/content-management/syntax-highlighting/#highlight-in-code-fences)
+You can add codeblocks using git code fence syntax. Be sure to define the language type. 
+
+[Hugo code-fences from the documentation](https://gohugo.io/content-management/syntax-highlighting/#highlight-in-code-fences)
