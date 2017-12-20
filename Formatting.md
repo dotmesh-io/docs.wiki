@@ -41,12 +41,12 @@ Shortcodes are used to inject rich media into markdown. See below for use cases 
 ### Videos
 Any video from youtube or vimeo can be easily embedded in markdown by adding the ID (found in the url) to the shortcode
 
-Example (where A8ScwhLh7uo is the video ID)
+Example (where xxx is the video ID)
 
 ```bash
-{{< youtube A8ScwhLh7uo >}}
+{{< youtube xxx >}}
 ```
 
 ```bash
-{{< vimeo A8ScwhLh7uo >}}
+{{< vimeo xxx >}}
 ```
