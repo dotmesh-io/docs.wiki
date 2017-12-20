@@ -50,11 +50,30 @@ Example (where xxx is the video ID)
 {{< vimeo xxx >}}
 ```
 
-### Figures
+### Figure
 A figure is used when you wish to add a caption with an image. The shortcode takes two variables, the image URL and the caption itself. 
 
 Example
 
 ```bash
 {{< figure src="http://www.fillmurray.com/1600/1200" title="Look it's Bill Murray everybody" >}}
+```
+
+### Code
+You can add codeblocks using git code fence syntax. Be sure to define the language type.
+
+Example
+
+```bash
+```go
+package main
+
+import (
+	"fmt"
+	"os"
+	"github.com/lukemarsden/datamesh/cmd/dm/pkg/commands"
+	"github.com/opentracing/opentracing-go"
+	zipkin "github.com/openzipkin/zipkin-go-opentracing"
+)
+```
 ```
