@@ -1,5 +1,9 @@
 Every docs page follows the same pattern. Although fairly straight forward, a little care should be taken to ensure consistency across pages.
 
+## Page creation (CLI)
+
+## Page creation (text editor)
+
 ## Front-matter
 
 ### title
@@ -31,3 +35,18 @@ Example.
 ```
 
 ## Shortcodes
+
+Shortcodes are used to inject rich media into markdown. See below for use cases and examples.
+
+### Videos
+Any video from youtube or vimeo can be easily embedded in markdown by adding the ID (found in the url) to the shortcode
+
+Example (where A8ScwhLh7uo is the video ID)
+
+```bash
+{{< youtube A8ScwhLh7uo >}}
+```
+
+```bash
+{{< vimeo A8ScwhLh7uo >}}
+```
