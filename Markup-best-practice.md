@@ -20,6 +20,16 @@ Bad example:
 ### Heading
 ```
 
+Good example:
+
+```bash
+## Heading
+Some text
+
+### Heading
+Some more text
+```
+
 ### Paragraphs
 Favour longer, conjoined paragraphs over lots of short paragraphs. You don't need to break at every period. Use judgement when deciding to break into a new paragraph.
 
