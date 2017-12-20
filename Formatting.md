@@ -63,3 +63,18 @@ Example
 You can add codeblocks using git code fence syntax. Be sure to define the language type. 
 
 [Hugo code-fences from the documentation](https://gohugo.io/content-management/syntax-highlighting/#highlight-in-code-fences)
+
+### Overviews
+When adding an overview, you should add it to the start of the page's markdown content to help introduce a user to core ideas or pre-requisites. 
+
+Please add in list format (ordered or unordered). Links and text styling are OK
+
+Example
+
+```bash
+{{% overview %}}
+1. A sound understanding of git flows
+2. [Kubernetes](https://www.kubernetes.com) & [Docker](https://www.docker.com) installed in place xyz.
+3. Patience and coffee
+{{% /overview %}}
+```
