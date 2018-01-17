@@ -77,7 +77,7 @@ You can add codeblocks using git code fence syntax. Be sure to define the langua
 ### Code added manually
 If you want to side-step Hugo's syntax highlighting and go it alone, then the following HTML provides an example of how to do so. I must stress, generally don't do this without good reason.
 
-Not that the `<div class="highlight">` must wrap around the whole block and the `<pre>` must have a class of `<pre class="chromaManual">`.
+Note that the `<div class="highlight">` must wrap around the whole block and the `<pre>` must have a class of `<pre class="chromaManual">`.
 
 ```
 <div class="highlight">
