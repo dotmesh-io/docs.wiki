@@ -60,8 +60,8 @@ Example (where xxx is the video ID)
 {{< vimeo xxx >}}
 ```
 
-### Figure
-A figure is used when you wish to add a caption with an image. The shortcode takes two variables, the image URL and the caption itself. 
+### Images, with optional caption
+A figure is used when you wish to add a caption with an image. The shortcode takes two variables, the image URL and the caption itself. If you don't need a caption, simply leave the title blank.
 
 Example
 
