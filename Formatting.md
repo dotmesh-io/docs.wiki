@@ -60,13 +60,13 @@ Example (where xxx is the video ID)
 {{< vimeo xxx >}}
 ```
 
-### Images, with optional caption
+### Images, with optional caption and link
 A figure is used when you wish to add a caption with an image. The shortcode takes two variables, the image URL and the caption itself. If you don't need a caption, simply leave the title blank.
 
 Example
 
 ```bash
-{{< figure src="http://www.fillmurray.com/1600/1200" title="Look it's Bill Murray everybody" >}}
+{{< figure src="http://www.fillmurray.com/1600/1200" title="Look it's Bill Murray everybody" link="/<somepage>" >}}
 ```
 
 ### Code
