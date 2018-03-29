@@ -69,6 +69,14 @@ Example
 {{< figure src="http://www.fillmurray.com/1600/1200" title="Look it's Bill Murray everybody" link="/<somepage>" >}}
 ```
 
+You can refer to images in `docs` repo with a `src` like so:
+
+```bash
+{{< figure src="blog/deep-dive-dotmesh/images/Dotmesh briefing deck - Jan 18-page-002.jpg" >}}
+```
+
+...for an image file in `hugo/content/blog/deep-dive-dotmesh/images/Dotmesh\ briefing\ deck\ -\ Jan\ 18-page-002.jpg`.
+
 ### Code
 You can add codeblocks using git code fence syntax. Be sure to define the language type. 
 
